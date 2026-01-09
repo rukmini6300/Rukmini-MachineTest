@@ -1,0 +1,206 @@
+/* Home page mobile view */
+@media (max-width: 576px ) {
+    .win-header-left, .win-header-right{
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .bitsky-list{
+        display: none;
+    }
+    .market-left, .market-right{
+        width: 100%;
+        min-width: 100%;
+        margin-bottom: 30px;
+        height: 336px;
+    }
+    .bitsky{
+       display: block;
+    }
+    .bitsky-market-playOff{
+        display: block;
+    }
+    .bitsky-market{
+        margin-top: 0px;
+    }
+    .bitsky-playoff-left, .bitsky-playoff-right{
+        width: 100%;
+        padding-top: 30px;
+    }
+    .popularGame-list >li{
+        width: 50%;
+    }
+    .bitsky-subscribe{
+        display: block;
+    }
+    .subscribe-left{
+        margin-bottom: 30px;
+    }
+    .subscribe-content{
+        height: 275px;
+    }
+    .socialMedia-left{
+        width: 100%;
+        margin-top: 60px;
+    }
+    .follow-content{
+        text-align: center;
+    }
+    .socailMedia-right{
+        width: 100%;
+    }
+    .social-content >small{
+        padding-left: 10px;
+        font-size: 16px;
+    }
+    .social-content >span >img{
+        width: 30px;
+    }
+    .footer-list >li{
+        width: 50%;
+        margin-bottom: 30px;
+    }
+    .footer-list-content span{
+        top: 25px;
+    }
+    .footer-list-content{
+        padding-top: 20px;
+    }
+    .copyRights{
+        padding: 20px 0px;
+    }
+  
+}
+/* tablet view */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .win-header-left,
+    .win-header-right {
+        width: 50%;
+        /* margin-bottom: 30px; */
+    }
+    .win-header-left p{
+        font-size: 50px;
+    }
+    .win-playNowBtn{
+        margin-top:0px;
+    }
+    .winBig-img img{
+        width: 435px;
+    }
+    .slot-machine img{
+        width: 300px;
+    }
+    .coin-2{
+        top: 7px;
+    }
+    .coin-4{
+        left: 0px;
+    }
+    .bitsky-list{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 18px 0px;
+    }
+
+    .market-left,
+    .market-right{
+        width: 48%;
+        min-width: 48%;
+        height: 360px;
+        margin-bottom: 30px;
+    }
+
+    .bitsky{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .bitsky-market-playOff{
+        display: flex;
+        gap: 20px;
+    }
+
+    .bitsky-playoff-left,
+    .bitsky-playoff-right{
+        width: 48%;
+        padding-top: 20px;
+    }
+
+    .popularGame-list > li{
+        width: 33.33%;
+    }
+    .popularGame-list >li:last-child{
+        display: none;
+    }
+
+    .bitsky-subscribe{
+        display: flex;
+        gap: 20px;
+    }
+    .boy-btn{
+        margin-top: 20px;
+    }
+    .subscribe-left,
+    .subscribe-right{
+        width: 50%;
+    }
+    .girl-btn{
+        margin-top: 20px;
+    }
+
+    .subscribe-content{
+        height: 300px;
+    }
+
+    .socialMedia-left{
+        width: 40%;
+        margin-top: 0;
+    }
+
+    .socailMedia-right{
+        width: 60%;
+    }
+
+    .follow-content{
+        text-align: left;
+    }
+
+    .footer-list > li{
+        width: 22%;
+        margin: 25px 0px;
+    }
+
+    .copyRights{
+        padding: 25px 0;
+    }
+    .rotate-btn{
+        transform: rotate(-4deg) skewX(-32deg) translate(46px, -31px);
+    }
+    .social-content >span >img{
+        width: 40px;
+    }
+    .social-content >small{
+        font-size: 16px;
+        padding-left: 10px;
+        font-weight: 400;
+    }
+    .footer-list-content >span{
+        top: 55px;
+    }
+    .markent-right-content{
+        margin: 25px;
+    }
+    .win-playNowBtn{
+        margin-top: 20px;
+    }
+    .subscribe-content >p{
+        font-size: 20px;
+    }
+}
+
+
+/* Small Tablet */
+@media (min-width: 576px) and (max-width: 767px) {
+    
+}

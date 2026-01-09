@@ -1,0 +1,324 @@
+.my-account {
+    height: 100vh;
+    background-color: rgb(14 14 14);
+}
+
+.my-account-header {
+    height: 70px;
+    display: flex;
+    gap: 1rem;
+}
+
+.my-account-header>div {
+    display: inline-flex;
+    height: 100%;
+    background-color: #1b1b1b;
+    border-radius: 8px;
+}
+
+.my-account-header-left {
+    clip-path: polygon(0% 0, 100% 0, 92% 100%, 0 100%);
+    width: 15%;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.my-account-header-left{
+color: #fff;
+font-size: 25px;
+font-family: 'Pacifico', cursive;
+transform: rotate(-3deg);
+text-shadow:0 0 6px rgba(255, 105, 180, 0.8),0 4px 8px rgba(0, 0, 0, 0.5);
+text-align: center;
+}
+.my-account-header-right {
+    clip-path: polygon(2% 0, 100% 0, 100% 83%, 0 100%);
+    width: 85%;
+}
+
+.my-account-header-right>div {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.my-account-header-right>div>div {
+    height: 70%;
+    min-width: 100px;
+}
+
+.off-market {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1rem;
+    padding: 0 1rem;
+    color: black;
+    background-color: rgb(255 0 238);
+}
+
+.off-market>div:first-child {
+    height: 25px;
+    width: 25px;
+    border-radius: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.off-market img {
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    border: 2px solid rgb(255 0 238);
+}
+
+
+.coins {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1rem;
+    padding: 0 1rem;
+    color: white;
+    border: 1px solid greenyellow;
+}
+
+.coins>div:last-child {
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: greenyellow;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1rem;
+    padding: 0 1rem;
+    color: white;
+    border: 2px solid white;
+}
+
+.profile>div:first-child {
+    height: 25px;
+    width: 25px;
+    border-radius: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile img {
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid rgb(255 0 238);
+}
+
+.my-account-body {
+    border: 2px solid;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.my-account-body-container {
+    height: 90%;
+    width: 70%;
+}
+
+.tabs-container {
+    height: 10%;
+    margin-bottom: 2rem;
+}
+
+.tab {
+    display: inline-block;
+    width: 25%;
+    height: 100%;
+    position: relative;
+    color: white;
+}
+
+.tab-child {
+    height: 100%;
+    width: 140%;
+    position: absolute;
+    left: -20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tab-child:hover {
+    cursor: pointer;
+    background-color: rgb(255 0 238);
+}
+
+.second,
+.last {
+    clip-path: polygon(0% 0%, 100% 0%, 72% 100%, 28% 100%);
+    background-color: rgb(27 27 27);
+}
+
+.first,
+.third {
+    clip-path: polygon(28% 0px, 72% 0px, 100% 100%, 0px 100%);
+    background-color: rgb(27 27 27);
+}
+
+.selected {
+    box-shadow: inset 0 -1px 10px #333;
+    background-color: rgb(255 0 238);
+}
+
+.tabs-body {
+    border: 2px solid;
+    height: 90%;
+    background-color: rgb(27 27 27);
+}
+
+.tabs-body-header {
+    height: 10%;
+}
+
+.tabs-body-header>div {
+    height: 100%;
+    width: 200px;
+    margin: auto;
+    color: black;
+    background-color: rgb(255 0 238);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    border-radius: 0.5rem;
+}
+
+.tabs-body-section {
+    height: 90%;
+}
+
+.tabs-body-section>div:first-child {
+    display: inline-flex;
+    vertical-align: top;
+    width: 40%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-image>div {
+    height: 70%;
+    width: 60%;
+}
+
+.name-container {
+    height: 35%;
+    text-align: center;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+}
+
+.name-container>p {
+    display: inline-block;
+    vertical-align: bottom;
+    color: white;
+    font-weight: 800;
+}
+
+.name-container .name-last {
+    color: rgb(255 0 238);
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.name-container .name-first {
+    color: rgb(255 0 238);
+}
+
+.polygon-image {
+    height: 65%;
+    clip-path: polygon(6% 0, 94% 0, 100% 10%, 100% 70%, 50% 100%, 50% 100%, 0 70%, 0 10%);
+    border: 1px solid rgb(255 0 238);
+}
+
+.polygon-image img {
+    height: 100%;
+    width: 100%;
+}
+
+.tabs-body-section>div:last-child {
+    display: inline-block;
+    width: 60%;
+    height: 100%;
+
+}
+
+.section-form {
+    padding: 2rem;
+}
+
+.form-content {
+    display: flex;
+    color: whitesmoke;
+    align-items: center;
+    justify-content: center !important;
+    height: 100%;
+}
+
+.section-form>div {
+    display: flex;
+    margin: 2rem 0px;
+}
+
+.section-form input {
+    max-width: 50%;
+    padding: 0.8rem;
+    background: transparent;
+    outline: none;
+    color: white;
+}
+
+.section-form input::placeholder {
+    color: white;
+}
+
+.section-form input:nth-child(even) {
+    border: 0px;
+    border-top: 2px solid;
+    border-left: 2px solid;
+    transform: rotate(0deg) skewX(-28deg);
+}
+
+.section-form input:nth-child(odd) {
+    border: 0px;
+    border-bottom: 2px solid;
+    margin-right: 10px;
+}
+
+.section-form>div:last-child {
+    justify-content: end;
+}
+
+.section-form button {
+    padding: 0.6rem;
+    background-color: rgb(255 0 238);
+    outline: none;
+    border: 0px solid;
+    border-radius: 0.5rem;
+}
